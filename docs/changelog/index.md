@@ -4,7 +4,7 @@ title: Changelog
 
 # Deep Space Changelog
 
-The release history of the Deep Space platform — DS Pro, DS Sync, DS Site, KAI and the platform itself — from the first DS Sync for Revit release in October 2020 through to July 2025. 91 updates, hosted here permanently with their original text and the images that could be recovered.
+The release history of the Deep Space platform — DS Pro, DS Sync, DS Site, KAI and the platform itself — from the first DS Sync for Revit release in October 2020 through to December 2026. 92 updates, hosted here permanently with their original text and the images that could be recovered.
 
 !!! info "Where the changelog continues"
     From August 2025 the product changelog is published on Deep Space Horizon at [feedback.deepspacesync.com/changelog](https://feedback.deepspacesync.com/changelog). This site is the permanent home of everything before that point, and of DS Pro releases published here since.
@@ -17,6 +17,12 @@ The release history of the Deep Space platform — DS Pro, DS Sync, DS Site, KAI
 <p><span class="cl-badge cl-badge-platform">DS Platform</span> <span class="cl-badge cl-badge-construction">DS Pro for Construction</span> <span class="cl-badge cl-badge-design">DS Pro for Design</span> <span class="cl-badge cl-badge-site">DS Site</span> <span class="cl-badge cl-badge-navisworks">DS Sync for Navisworks</span> <span class="cl-badge cl-badge-revit">DS Sync for Revit</span> <span class="cl-badge cl-badge-kai">KAI</span></p>
 
 <p class="cl-note">Entries marked <span class="cl-inferred">inferred</span> have a category assigned during reconstruction because the original Sleekplan badge was not available. Entries marked <span class="cl-src">announcement email</span> were reconstructed from product announcement emails rather than Sleekplan.</p>
+
+## 2026
+
+| Date | Category | Update |
+|---|---|---|
+| 22 Dec 2026 | <span class="cl-badge cl-badge-revit">DS Sync for Revit</span> | [Deep Space Sync 1.8.4.10 beta adds Revit 2026 and 2027](2026.md#cl-r-2026-12-22) |
 
 ## 2025
 

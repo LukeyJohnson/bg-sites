@@ -45,6 +45,7 @@ nav:
           - DS Partner: ds-partner.md
           - Changelog:
               - Overview: changelog/index.md
+              - 2026: changelog/2026.md
               - 2025: changelog/2025.md
               - 2024: changelog/2024.md
               - 2023: changelog/2023.md

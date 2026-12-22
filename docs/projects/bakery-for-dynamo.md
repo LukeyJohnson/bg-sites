@@ -54,7 +54,7 @@ Bakery brings together Luke's custom work, including XML processing with Python'
   <div><dt>Build geometry-driven routines</dt><dd>Use room boundaries, curves, points and element geometry in modelling and review tasks, including floor creation and section-box workflows.</dd></div>
 </dl>
 
-[Browse the documented node groups](https://dynamonodes.com/2016/01/27/bakery-node-index/), or explore the [Bakery articles on Dynamo Nodes](https://dynamonodes.com/category/bakery/) for individual examples.
+[Browse the documented node groups](https://dynamonodes.com/2016/01/27/bakery-node-index/), or explore the [Bakery articles on Dynamo Nodes](https://dynamonodes.com/category/bakery/) for individual examples. The package was first announced on What Revit Wants: [Bakery for Dynamo](https://wrw.blackgrid.com.au/bakery-for-dynamo/) and the later [big update to the Bakery package](https://wrw.blackgrid.com.au/big-update-to-bakery-package-for/).
 
 ## See the tools in use
 

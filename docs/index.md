@@ -99,7 +99,7 @@ hide:
 
 <section class="bg-journal" aria-labelledby="journal-title">
   <div><p class="bg-eyebrow">03 / Ideas from the field</p><h2 id="journal-title">What Revit Wants.</h2><p>Luke Johnson on Revit, BIM, construction technology and the tools changing how we work.</p></div>
-  <a class="bg-button bg-button-secondary" href="https://wrw.is/">Read the journal <span aria-hidden="true">↗</span></a>
+  <a class="bg-button bg-button-secondary" href="https://wrw.blackgrid.com.au/">Read the journal <span aria-hidden="true">↗</span></a>
 </section>
 
 <div class="bg-home-signoff"><span>BLACK GRID</span><span>Built for the work ahead.</span><a href="#home-title">Back to top ↑</a></div>

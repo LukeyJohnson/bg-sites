@@ -52,7 +52,7 @@ Continue with the **[Get started with ShadowGrid guide](install.md)** for the in
 <h2 id="shadowgrid-stay-connected">Keep building with us</h2>
 <p>Follow Black Grid and Luke for ShadowGrid news, practical BIM tools and AI workflows.</p>
 <p><a href="https://www.linkedin.com/company/black-grid/" target="_blank" rel="noopener noreferrer">Black Grid on LinkedIn</a> · <a href="https://www.facebook.com/WhatRevitWants/" target="_blank" rel="noopener noreferrer">What Revit Wants on Facebook</a> · <a href="https://x.com/LukeyJohnson" target="_blank" rel="noopener noreferrer">Luke on X / Twitter</a></p>
-<p><a class="md-button" href="https://wrw.is/feed/" target="_blank" rel="noopener noreferrer">Subscribe to What Revit Wants RSS</a></p>
+<p><a class="md-button" href="https://wrw.blackgrid.com.au/feed.xml" target="_blank" rel="noopener noreferrer">Subscribe to What Revit Wants RSS</a></p>
 </section>
 
 Your order is verified with Stripe before a key is issued. If verification is still processing, wait and reload this page. If you completed checkout but cannot recover your key, keep your Stripe receipt and contact [luke@blackgrid.com.au](mailto:luke@blackgrid.com.au). Avoid placing another order to retry key delivery.

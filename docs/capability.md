@@ -62,7 +62,7 @@ hide:
     <h3>Implementation across teams and regions</h3>
     <p>As a former Revizto Implementation Services Director for ANZ and Asia Pacific, Luke worked across customer rollout, collaboration workflows and user adoption. That experience informs a practical approach to implementation: understand the project, work alongside its people and connect the software to the way the team delivers.</p>
     <h3>Building tools and sharing knowledge</h3>
-    <p>A founder of Deep Space, Autodesk Expert Elite alumnus and author of <a href="https://wrw.is/">What Revit Wants</a> since 2008, Luke combines software development and automation with a long record of sharing practical technical knowledge. That depth supports both detailed problem-solving and the wider decisions needed to deliver change.</p>
+    <p>A founder of Deep Space, Autodesk Expert Elite alumnus and author of <a href="https://wrw.blackgrid.com.au/">What Revit Wants</a> since 2008, Luke combines software development and automation with a long record of sharing practical technical knowledge. That depth supports both detailed problem-solving and the wider decisions needed to deliver change.</p>
   </div>
 </section>
 
@@ -78,7 +78,7 @@ hide:
 
 <section class="bg-capability-links" aria-labelledby="explore-title">
   <h2 id="explore-title">See the thinking. Explore the tools.</h2>
-  <p><a href="https://www.linkedin.com/in/lukesjohnson/">LinkedIn profile ↗</a><a href="https://wrw.is/">What Revit Wants ↗</a><a href="../projects/shadowgrid/">ShadowGrid →</a><a href="../ds-partner/">Deep Space partnership →</a></p>
+  <p><a href="https://www.linkedin.com/in/lukesjohnson/">LinkedIn profile ↗</a><a href="https://wrw.blackgrid.com.au/">What Revit Wants ↗</a><a href="../projects/shadowgrid/">ShadowGrid →</a><a href="../ds-partner/">Deep Space partnership →</a></p>
 </section>
 
 <section class="bg-capability-contact" aria-labelledby="contact-title">
